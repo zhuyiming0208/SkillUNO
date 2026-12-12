@@ -11,9 +11,27 @@
 
 ## [Unreleased]
 
-**重构文档**
-**重构测试**
-**把自动发现模组优化了一下**
+(暂无待发布内容)
+
+---
+
+## [v1.23.0] - 2026-12-12
+
+### 用户视角
+- 重构文档
+- 重构测试
+- 把自动发现模组优化了一下
+- 加入了sku,小白也可以做模组了！
+
+### 开发者视角
+#### Added
+- `sku.py`负责主要编译
+- `test_sku.py`增加了一些测试
+- `LOD.sku`重构了lod 当然json和py还留着
+- 还有一些测试不重要 此处略过
+
+#### Changed
+- `pyproject.toml` 加了一个新命令：python sku.py check/build (-h)
 
 ---
 
@@ -1134,7 +1152,8 @@ UNO 提醒、对手手牌数显示、帮助引导
 ---
 *注：完整的测试与验证信息，请查看项目根目录下的 `tests/` 文件夹及 CI 状态。*
 
-[Unreleased]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.22.1...HEAD
+[Unreleased]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.23.0...HEAD
+[v1.23.0]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.22.1...1.23.0
 [v1.22.1]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.22.0...v1.22.1
 [v1.22.0]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.21.0...v1.22.0
 [v1.21.0]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.20.1...v1.21.0
@@ -1158,7 +1177,3 @@ UNO 提醒、对手手牌数显示、帮助引导
 [v1.14.0]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.13.0...v1.14.0
 [v1.13.0]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.12.2...v1.13.0
 [v1.12.2]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.12.1...v1.12.2
-[v1.12.1]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.12.0...v1.12.1
-[v1.12.0]: https://github.com/zhuyiming0208/SkillUNO/compare/v1.11.0...v1.12.0
-
-`再之前的就没有保存了……`
